@@ -2,7 +2,7 @@
 
 # How to Build Scroll Filter List
 
-A HarmonyOS NEXT application for browsing and managing contacts on smartwatches. Built with ArkTS and ArkUI, it lets users quickly navigate an alphabetical contact list, jump to recent contacts, select multiple contacts at once, and adjust display preferences all designed for the round watch screen using a mock contact dataset.
+A HarmonyOS application for browsing and managing contacts on smartwatches. Built with ArkTS and ArkUI, it lets users quickly navigate an alphabetical contact list, jump to recent contacts, select multiple contacts at once, and adjust display preferences all designed for the round watch screen using a mock contact dataset.
 
 # Preview
 
